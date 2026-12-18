@@ -1,0 +1,67 @@
+{
+  "profile": {
+    "name": "Ali Tamjidfaridi",
+    "initials": "AT",
+    "role": "MSc Student · Energy Systems",
+    "bio": "Collecting ideas from my master's journey and turning them into short essays. If something here resonates, say hi — I answer every message."
+  },
+  "channels": [
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "alitamjidfaridi@gmail.com",
+      "href": null
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@_alitamjid",
+      "href": "https://instagram.com/_alitamjid"
+    },
+    {
+      "id": "whatsapp",
+      "label": "WhatsApp",
+      "handle": "+98 9302534640",
+      "href": "https://wa.me/989302534640"
+    }
+  ],
+  "essays": [
+    {
+      "id": "essay-1",
+      "index": "01",
+      "tag": "Energy",
+      "title": "Fuel Cell Failures in a Photovoltaic Microgrid",
+      "hook": "Serving a Small Community: An FMEA–BWM Analysis of Causes and Inspection Priorities",
+      "minutes": 4,
+      "url": null
+    },
+    {
+      "id": "essay-2",
+      "index": "02",
+      "tag": "Cities",
+      "title": "Cities That Listen",
+      "hook": "On urban noise, design and the quiet corners where thinking happens.",
+      "minutes": 6,
+      "url": null
+    },
+    {
+      "id": "essay-3",
+      "index": "03",
+      "tag": "Habits",
+      "title": "A Semester of Slow Mornings",
+      "hook": "An experiment in attention: one term without a phone in my pocket.",
+      "minutes": 5,
+      "url": null
+    },
+    {
+      "id": "essay-4",
+      "index": "04",
+      "tag": "Writing",
+      "title": "Why I Write Like Nobody's Grading",
+      "hook": "Escaping the essay voice of academia and finding a voice of my own.",
+      "minutes": 3,
+      "url": null
+    }
+  ],
+  "adminPassword": "ali-admin-2026"
+}
